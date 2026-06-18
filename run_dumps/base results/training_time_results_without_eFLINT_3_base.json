@@ -1,0 +1,2217 @@
+{
+  "metadata": {
+    "total_rounds": 220,
+    "REMOVE_CLIENT_ROUND": -1,
+    "SHRINK_SERVER": false,
+    "ADD_CLIENT_ROUND": -1,
+    "ADD_CLIENT_CLEAN": false,
+    "total_training_time_s": 5.016,
+    "total_vfl_time_s": 4.9585,
+    "total_reasoning_time_s": 0.0,
+    "total_infrastructure_time_s": 0.0003,
+    "avg_reasoning_time_per_round_s": 0.0,
+    "avg_infra_time_per_round_s": 0.0
+  },
+  "results": [
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 1,
+      "accuracy": 43.93246570524094,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0248
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 2,
+      "accuracy": 44.84699261343651,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0225
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 3,
+      "accuracy": 45.708758353851564,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0256
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 4,
+      "accuracy": 46.658459373900804,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0223
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 5,
+      "accuracy": 47.66092156173057,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0205
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 6,
+      "accuracy": 48.89201547660921,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0205
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 7,
+      "accuracy": 50.123109391487866,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0219
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 8,
+      "accuracy": 51.38937741822019,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0238
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 9,
+      "accuracy": 52.4621878297573,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.021
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 10,
+      "accuracy": 53.79880408019697,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0259
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 11,
+      "accuracy": 54.871614491734086,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0265
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 12,
+      "accuracy": 55.83890256771017,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0253
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 13,
+      "accuracy": 57.14034470629616,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0218
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 14,
+      "accuracy": 58.00211044671122,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0204
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 15,
+      "accuracy": 59.21561730566304,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0243
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 16,
+      "accuracy": 60.30601477312698,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0229
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 17,
+      "accuracy": 61.32606401688358,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0246
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 18,
+      "accuracy": 62.41646148434752,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0205
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 19,
+      "accuracy": 63.43651072810411,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0216
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 20,
+      "accuracy": 64.49173408371439,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0245
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 21,
+      "accuracy": 65.3359127682026,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0199
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 22,
+      "accuracy": 66.33837495603237,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0233
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 23,
+      "accuracy": 67.05944424903271,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0223
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 24,
+      "accuracy": 67.7101653183257,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0221
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 25,
+      "accuracy": 68.3081252198382,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0219
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 26,
+      "accuracy": 68.88849806542385,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0217
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 27,
+      "accuracy": 69.50404502286317,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0213
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 28,
+      "accuracy": 69.89096025325361,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0222
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 29,
+      "accuracy": 70.31304959549772,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0213
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 30,
+      "accuracy": 70.73513893774182,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0196
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 31,
+      "accuracy": 71.19240239183961,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0215
+    },
+    {
+      "timestamp": "2026-06-16 22:16:08",
+      "train_round": 32,
+      "accuracy": 71.63207879001055,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0211
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 33,
+      "accuracy": 72.03658107632782,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0232
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 34,
+      "accuracy": 72.4938445304256,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0231
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 35,
+      "accuracy": 72.84558564896237,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0205
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 36,
+      "accuracy": 73.1445655997186,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0247
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 37,
+      "accuracy": 73.51389377418221,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0235
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 38,
+      "accuracy": 73.70735138937742,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0239
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 39,
+      "accuracy": 73.90080900457264,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0204
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 40,
+      "accuracy": 74.18220189940205,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0206
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 41,
+      "accuracy": 74.49876890608512,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0223
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 42,
+      "accuracy": 74.78016180091453,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0236
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 43,
+      "accuracy": 75.02638058389026,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0238
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 44,
+      "accuracy": 75.14948997537813,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.024
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 45,
+      "accuracy": 75.21983819908547,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.023
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 46,
+      "accuracy": 75.48364403798804,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0229
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 47,
+      "accuracy": 75.76503693281744,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0232
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 48,
+      "accuracy": 76.04642982764686,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0199
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 49,
+      "accuracy": 76.32782272247626,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0218
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 50,
+      "accuracy": 76.55645444952515,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0218
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 51,
+      "accuracy": 76.83784734435456,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0206
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 52,
+      "accuracy": 77.08406612733029,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0216
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 53,
+      "accuracy": 77.20717551881815,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0205
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 54,
+      "accuracy": 77.33028491030602,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0223
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 55,
+      "accuracy": 77.47098135772072,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0215
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 56,
+      "accuracy": 77.61167780513541,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0217
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 57,
+      "accuracy": 77.73478719662329,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0204
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 58,
+      "accuracy": 77.9282448118185,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0215
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 59,
+      "accuracy": 78.08652831516004,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0216
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 60,
+      "accuracy": 78.26239887442841,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0208
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 61,
+      "accuracy": 78.43826943369679,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0218
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 62,
+      "accuracy": 78.5789658811115,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0218
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 63,
+      "accuracy": 78.73724938445305,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0226
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 64,
+      "accuracy": 78.89553288779459,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0254
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 65,
+      "accuracy": 79.12416461484348,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0234
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 66,
+      "accuracy": 79.30003517411185,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0242
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 67,
+      "accuracy": 79.54625395708759,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0224
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 68,
+      "accuracy": 79.68695040450228,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0208
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 69,
+      "accuracy": 79.75729862820964,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.022
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 70,
+      "accuracy": 79.8804080196975,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0208
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 71,
+      "accuracy": 80.09145269081955,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0222
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 72,
+      "accuracy": 80.23214913823425,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0226
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 73,
+      "accuracy": 80.35525852972214,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0243
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 74,
+      "accuracy": 80.49595497713683,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0203
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 75,
+      "accuracy": 80.67182553640521,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0234
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 76,
+      "accuracy": 80.72458670418573,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0238
+    },
+    {
+      "timestamp": "2026-06-16 22:16:09",
+      "train_round": 77,
+      "accuracy": 80.86528315160042,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0209
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 78,
+      "accuracy": 81.0411537108688,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0247
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 79,
+      "accuracy": 81.16426310235667,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0202
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 80,
+      "accuracy": 81.30495954977137,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.021
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 81,
+      "accuracy": 81.42806894125924,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0221
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 82,
+      "accuracy": 81.62152655645446,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0243
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 83,
+      "accuracy": 81.6918747801618,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0238
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 84,
+      "accuracy": 81.72704889201547,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0219
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 85,
+      "accuracy": 81.85015828350333,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0239
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 86,
+      "accuracy": 82.00844178684488,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0232
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 87,
+      "accuracy": 82.13155117833276,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0224
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 88,
+      "accuracy": 82.23707351389378,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0238
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 89,
+      "accuracy": 82.39535701723531,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0307
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 90,
+      "accuracy": 82.58881463243053,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0345
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 91,
+      "accuracy": 82.60640168835737,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0279
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 92,
+      "accuracy": 82.6239887442842,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0235
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 93,
+      "accuracy": 82.67674991206472,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0217
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 94,
+      "accuracy": 82.72951107984522,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.021
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 95,
+      "accuracy": 82.90538163911361,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0198
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 96,
+      "accuracy": 83.04607808652833,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0213
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 97,
+      "accuracy": 83.09883925430883,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0205
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 98,
+      "accuracy": 83.20436158986986,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.022
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 99,
+      "accuracy": 83.25712275765036,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0206
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 100,
+      "accuracy": 83.34505803728456,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0229
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 101,
+      "accuracy": 83.46816742877242,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0258
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 102,
+      "accuracy": 83.48575448469926,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0253
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 103,
+      "accuracy": 83.59127682026029,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0237
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 104,
+      "accuracy": 83.66162504396763,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0216
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 105,
+      "accuracy": 83.71438621174815,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.021
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 106,
+      "accuracy": 83.74956032360183,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0227
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 107,
+      "accuracy": 83.89025677101654,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.025
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 108,
+      "accuracy": 84.04854027435807,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0212
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 109,
+      "accuracy": 84.17164966584593,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0249
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 110,
+      "accuracy": 84.25958494548013,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0213
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 111,
+      "accuracy": 84.34752022511431,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0265
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 112,
+      "accuracy": 84.4354555047485,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0222
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 113,
+      "accuracy": 84.4354555047485,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0208
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 114,
+      "accuracy": 84.52339078438268,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0238
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 115,
+      "accuracy": 84.64650017587056,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0235
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 116,
+      "accuracy": 84.75202251143159,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0219
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 117,
+      "accuracy": 84.87513190291945,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0231
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 118,
+      "accuracy": 84.98065423848048,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0206
+    },
+    {
+      "timestamp": "2026-06-16 22:16:10",
+      "train_round": 119,
+      "accuracy": 85.01582835033416,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0218
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 120,
+      "accuracy": 85.06858951811466,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0239
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 121,
+      "accuracy": 85.12135068589518,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.02
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 122,
+      "accuracy": 85.19169890960254,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0215
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 123,
+      "accuracy": 85.20928596552938,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.02
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 124,
+      "accuracy": 85.33239535701723,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0209
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 125,
+      "accuracy": 85.38515652479775,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0239
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 126,
+      "accuracy": 85.38515652479775,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0202
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 127,
+      "accuracy": 85.42033063665141,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.025
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 128,
+      "accuracy": 85.43791769257825,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0222
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 129,
+      "accuracy": 85.52585297221245,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.021
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 130,
+      "accuracy": 85.56102708406613,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0208
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 131,
+      "accuracy": 85.66654941962716,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0244
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 132,
+      "accuracy": 85.71931058740768,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0252
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 133,
+      "accuracy": 85.77207175518818,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.022
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 134,
+      "accuracy": 85.87759409074921,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0226
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 135,
+      "accuracy": 86.00070348223707,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0239
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 136,
+      "accuracy": 86.05346465001759,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0223
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 137,
+      "accuracy": 86.1062258177981,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0244
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 138,
+      "accuracy": 86.14139992965177,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0237
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 139,
+      "accuracy": 86.15898698557861,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0216
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 140,
+      "accuracy": 86.17657404150545,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0217
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 141,
+      "accuracy": 86.28209637706648,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.022
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 142,
+      "accuracy": 86.31727048892014,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0216
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 143,
+      "accuracy": 86.3876187126275,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0224
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 144,
+      "accuracy": 86.45796693633486,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0226
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 145,
+      "accuracy": 86.51072810411537,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0235
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 146,
+      "accuracy": 86.54590221596905,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0209
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 147,
+      "accuracy": 86.63383749560325,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0218
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 148,
+      "accuracy": 86.73935983116426,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0247
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 149,
+      "accuracy": 86.80970805487162,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0205
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 150,
+      "accuracy": 86.82729511079845,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.021
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 151,
+      "accuracy": 86.86246922265212,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0225
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 152,
+      "accuracy": 86.86246922265212,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.022
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 153,
+      "accuracy": 86.8976433345058,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0225
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 154,
+      "accuracy": 86.95040450228632,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0213
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 155,
+      "accuracy": 87.00316567006683,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0209
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 156,
+      "accuracy": 87.02075272599366,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0205
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 157,
+      "accuracy": 87.0383397819205,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0215
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 158,
+      "accuracy": 87.09110094970102,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0217
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 159,
+      "accuracy": 87.17903622933521,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0233
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 160,
+      "accuracy": 87.23179739711571,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0232
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 161,
+      "accuracy": 87.24938445304255,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0213
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 162,
+      "accuracy": 87.26697150896939,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0242
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 163,
+      "accuracy": 87.33731973267676,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0225
+    },
+    {
+      "timestamp": "2026-06-16 22:16:11",
+      "train_round": 164,
+      "accuracy": 87.35490678860359,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0241
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 165,
+      "accuracy": 87.37249384453042,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0213
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 166,
+      "accuracy": 87.42525501231094,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0247
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 167,
+      "accuracy": 87.47801618009146,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.025
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 168,
+      "accuracy": 87.51319029194514,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0266
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 169,
+      "accuracy": 87.60112557157932,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0208
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 170,
+      "accuracy": 87.636299683433,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0246
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 171,
+      "accuracy": 87.72423496306718,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0226
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 172,
+      "accuracy": 87.82975729862821,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.023
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 173,
+      "accuracy": 87.86493141048189,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0236
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 174,
+      "accuracy": 87.90010552233556,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.021
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 175,
+      "accuracy": 87.95286669011607,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0204
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 176,
+      "accuracy": 87.9704537460429,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0228
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 177,
+      "accuracy": 87.95286669011607,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0228
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 178,
+      "accuracy": 88.00562785789658,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0223
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 179,
+      "accuracy": 88.02321491382342,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0255
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 180,
+      "accuracy": 88.07597608160394,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0202
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 181,
+      "accuracy": 88.09356313753078,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0252
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 182,
+      "accuracy": 88.14632430531128,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0255
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 183,
+      "accuracy": 88.18149841716497,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0236
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 184,
+      "accuracy": 88.19908547309181,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0233
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 185,
+      "accuracy": 88.23425958494549,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0254
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 186,
+      "accuracy": 88.25184664087232,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0224
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 187,
+      "accuracy": 88.26943369679915,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0205
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 188,
+      "accuracy": 88.30460780865283,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0226
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 189,
+      "accuracy": 88.33978192050651,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0241
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 190,
+      "accuracy": 88.41013014421387,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0242
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 191,
+      "accuracy": 88.48047836792121,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0204
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 192,
+      "accuracy": 88.51565247977489,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.024
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 193,
+      "accuracy": 88.51565247977489,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0218
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 194,
+      "accuracy": 88.53323953570172,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.024
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 195,
+      "accuracy": 88.53323953570172,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0206
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 196,
+      "accuracy": 88.58600070348224,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.023
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 197,
+      "accuracy": 88.58600070348224,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0202
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 198,
+      "accuracy": 88.6211748153359,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0213
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 199,
+      "accuracy": 88.6211748153359,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0209
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 200,
+      "accuracy": 88.65634892718958,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0208
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 201,
+      "accuracy": 88.65634892718958,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0247
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 202,
+      "accuracy": 88.72669715089694,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0214
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 203,
+      "accuracy": 88.77945831867746,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0206
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 204,
+      "accuracy": 88.7970453746043,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0231
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 205,
+      "accuracy": 88.83221948645796,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0214
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 206,
+      "accuracy": 88.8498065423848,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0209
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 207,
+      "accuracy": 88.8498065423848,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0203
+    },
+    {
+      "timestamp": "2026-06-16 22:16:12",
+      "train_round": 208,
+      "accuracy": 88.88498065423848,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0201
+    },
+    {
+      "timestamp": "2026-06-16 22:16:13",
+      "train_round": 209,
+      "accuracy": 88.88498065423848,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0277
+    },
+    {
+      "timestamp": "2026-06-16 22:16:13",
+      "train_round": 210,
+      "accuracy": 88.92015476609215,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0226
+    },
+    {
+      "timestamp": "2026-06-16 22:16:13",
+      "train_round": 211,
+      "accuracy": 88.97291593387267,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0211
+    },
+    {
+      "timestamp": "2026-06-16 22:16:13",
+      "train_round": 212,
+      "accuracy": 88.99050298979951,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0223
+    },
+    {
+      "timestamp": "2026-06-16 22:16:13",
+      "train_round": 213,
+      "accuracy": 89.00809004572633,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0214
+    },
+    {
+      "timestamp": "2026-06-16 22:16:13",
+      "train_round": 214,
+      "accuracy": 89.02567710165317,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0217
+    },
+    {
+      "timestamp": "2026-06-16 22:16:13",
+      "train_round": 215,
+      "accuracy": 89.02567710165317,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0198
+    },
+    {
+      "timestamp": "2026-06-16 22:16:13",
+      "train_round": 216,
+      "accuracy": 89.04326415758003,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0231
+    },
+    {
+      "timestamp": "2026-06-16 22:16:13",
+      "train_round": 217,
+      "accuracy": 89.09602532536054,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0208
+    },
+    {
+      "timestamp": "2026-06-16 22:16:13",
+      "train_round": 218,
+      "accuracy": 89.11361238128738,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0204
+    },
+    {
+      "timestamp": "2026-06-16 22:16:13",
+      "train_round": 219,
+      "accuracy": 89.11361238128738,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0213
+    },
+    {
+      "timestamp": "2026-06-16 22:16:13",
+      "train_round": 220,
+      "accuracy": 89.11361238128738,
+      "clients": 3,
+      "compliant": true,
+      "reasoning_time_s": 0.0,
+      "infrastructure_time_s": 0.0,
+      "vfl_time_s": 0.0234
+    }
+  ]
+}
