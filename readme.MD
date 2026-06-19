@@ -1,18 +1,10 @@
-# Scattered Directive
+# Data Governance Framework for Vertical Federated Learning
 
-Welcome to Scattered Directive. This is an automated and reproducible framework to deploy the digital data marketplace
-platform [DYNAMOS](https://github.com/Jorrit05/DYNAMOS) on the [FABRIC](https://portal.fabric-testbed.net) Research
-Infrastructure.
+This fork of the original [Scattered-Directive](https://github.com/DYNAMOS-UVA/Scattered-Directive) project serves as the codebase for my bachelor thesis. The thesis extends the original VFL workflow by embedding the Policy-as-Code language **eFLINT** as an active middleware layer, translating obligations from the **GDPR**, **EU Data Act**, and **Electricity Directive** into executable policies that enforce compliance before every training round.
 
-Scattered Directive automates the entire setup, from requesting nodes to configuring and deploying DYNAMOS with the
-relevant relations to the nodes all defined. This allows researchers and developers (you!) to utilise DYNAMOS without
-any hassle.
+The new eFLINT specification and middleware integration can be found in the following directories:
 
-To prove our implementation of Scattered Directive, we utilised it to implement a Vertical Federated Learning workload,
-creating a new archetype to support shared execution of the global model training on a trusted third party. This
-archetype is aptly named *Shared Execution via TTP*.
+- [eFLINT Specification](https://github.com/Ericmolenaar/Scattered-Directive/tree/thesisEric/eflint)
+- [VFL Middleware Integration](https://github.com/Ericmolenaar/Scattered-Directive/tree/thesisEric/vfl)
 
-## Setup
-
-Practically everything is automated. The only thing you need to do is open the FABRIC Jupyter Notebook, clone this
-repository into there, open `fabric/dynamos.ipynb` configure the preferred configuration of nodes and execute.
+To run the simulation, follow the same installation steps as the [regular Scattered-Directive setup](https://github.com/DYNAMOS-UVA/Scattered-Directive). The eFLINT Haskell REPL must also be installed separately from the [eFLINT GitLab repositories](https://gitlab.com/eflint).
