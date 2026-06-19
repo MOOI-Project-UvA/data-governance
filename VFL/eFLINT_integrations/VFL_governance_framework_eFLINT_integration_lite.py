@@ -179,7 +179,7 @@ def generate_scenario(round_number: int, active_client_indices: list) -> str:
     for each active client.
     """
     # Read and inline all specification files
-    spec_files = ["Ontology.eflint", "Consent.eflint", "Participation.eflint", "Init.eflint"]
+    spec_files = ["Ontology.eflint", "Consent.eflint", "Participation_lite.eflint", "Init_lite.eflint"]
     spec_content = []
     for filename in spec_files:
         filepath = os.path.join(EFLINT_DIR, filename)
