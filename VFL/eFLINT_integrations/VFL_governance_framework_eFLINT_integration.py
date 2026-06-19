@@ -1,3 +1,11 @@
+"""
+VFL Governance Framework with eFLINT Integration
+
+Note: This code is derived from and builds upon the original 
+Vertical Federated Learning baseline implementation found in `VFL_baseline_offline.py`.
+It has been extended to include dynamic compliance checking using the eFLINT framework.
+"""
+
 import pandas as pd
 import numpy as np
 import subprocess
@@ -658,9 +666,6 @@ class VFLServer():
         self.model.load_state_dict(state['model_state_dict'])
         self.optimizer.load_state_dict(state['optimizer_state_dict'])
         print(f"Server state loaded from {filepath}")
-
-
-
 
 # define clients
 all_clients = []
