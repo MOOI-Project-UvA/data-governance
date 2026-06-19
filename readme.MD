@@ -4,7 +4,7 @@ This fork of the original [Scattered-Directive](https://github.com/DYNAMOS-UVA/S
 
 The new eFLINT specification and middleware integration can be found in the following directories:
 
-- [eFLINT Specification](https://github.com/Ericmolenaar/Scattered-Directive/tree/thesisEric/eflint)
+- [eFLINT Specification](https://github.com/Ericmolenaar/Scattered-Directive/tree/thesisEric/data%20governance%20framework)
 - [VFL Middleware Integration](https://github.com/Ericmolenaar/Scattered-Directive/tree/thesisEric/vfl)
 
 To run the simulation, follow the same installation steps as the [regular Scattered-Directive setup](https://github.com/DYNAMOS-UVA/Scattered-Directive). The eFLINT Haskell REPL must also be installed separately from the [eFLINT GitLab repositories](https://gitlab.com/eflint).
