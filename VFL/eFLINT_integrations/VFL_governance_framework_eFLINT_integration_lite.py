@@ -8,9 +8,7 @@ It has been extended to include dynamic compliance checking using the eFLINT fra
 
 import pandas as pd
 import numpy as np
-import subprocess
 import time
-import shutil
 import sys
 import os
 import io
@@ -20,48 +18,25 @@ import torch.nn as nn
 import torch.optim as optim
 from collections import OrderedDict
 from sklearn.preprocessing import StandardScaler
+from simulation_config import SPEC_DIR, calibrate_cabal_overhead, parse_args, run_repl
 
 # Set seed 0
 SEED = 0
 np.random.seed(SEED)
 torch.manual_seed(SEED)
 
-#eFLINT configuration
-EFLINT_DIR = r"C:\Users\Eric\haskell-implementation"
-EFLINT_ENABLED = True
-
-# Calibrate cabal overhead
-def calibrate_cabal_overhead() -> float:
-    print("Measuring baseline Cabal spin-up time")
-    dummy_path = os.path.join(EFLINT_DIR, "_tmp_dummy.eflint")
-    with open(dummy_path, "w") as f:
-        f.write("// Empty file for calibration\n")
-
-    env = os.environ.copy()
-    env["PATH"] = r"C:\ghcup\bin;C:\Users\Eric\ghcup\bin;C:\msys64\usr\bin;" + env["PATH"]
-    cabal_exe = r"C:\ghcup\bin\cabal-3.14.2.0.exe"
-    cmd = f'"{cabal_exe}" exec eflint-repl -- "_tmp_dummy.eflint"'
-
-    t0 = time.perf_counter()
-    subprocess.run(
-        cmd, capture_output = True, cwd = EFLINT_DIR,
-        env = env, shell = True, stdin=subprocess.DEVNULL
-    )
-    cabal_spinup_time = time.perf_counter() - t0
-    os.remove(dummy_path)
-
-    print(f"Baseline Cabal boot overhead: {cabal_spinup_time:.4f}s")
-    return cabal_spinup_time
+args = parse_args()
+EFLINT_ENABLED = not args.without_eflint
 
 # Save the CABAL_BOOT_OVERHEAD
 if EFLINT_ENABLED:
-    CABAL_BOOT_OVERHEAD = calibrate_cabal_overhead()
+    CABAL_BOOT_OVERHEAD = calibrate_cabal_overhead(args)
 else:
     CABAL_BOOT_OVERHEAD = 0.0
     print("eFLINT is disabled. Skipping Cabal overhead calibration.")
 
 # Load the full RECS dataset
-recs_data = pd.read_csv("recs2015_public_v4.csv", low_memory = False)
+recs_data = pd.read_csv(args.dataset, low_memory = False)
 
 # Drop imputation flag columns (Z-columns) and weight columns (NWEIGHT etc.)
 z_cols = [col for col in recs_data.columns if col.startswith('Z')]
@@ -143,13 +118,13 @@ print(f"Target distribution:\n{server_labels.value_counts()}")
 
 # Configuration
 NOF_CLIENTS = 3
-TOTAL_ROUNDS = 220
+TOTAL_ROUNDS = args.rounds
 REMOVE_CLIENT_ROUND = -1
 ADD_CLIENT_ROUND = -1
 SHRINK_SERVER = False
 ADD_CLIENT_CLEAN = False
 SERVER_CHECKPOINT_PATH = "server_state.pth"
-WITHDRAW_CONSENT_ROUND = -1
+WITHDRAW_CONSENT_ROUND = args.withdraw_consent_round if args.withdraw_consent_round is not None else -1
 WITHDRAW_CONSENT_COMPANY = "company-b"
 WITHDRAW_CONSENT_DATA = "housing-characteristics-data"
 
@@ -182,7 +157,7 @@ def generate_scenario(round_number: int, active_client_indices: list) -> str:
     spec_files = ["Ontology.eflint", "Consent.eflint", "Participation_lite.eflint", "Init_lite.eflint"]
     spec_content = []
     for filename in spec_files:
-        filepath = os.path.join(EFLINT_DIR, filename)
+        filepath = SPEC_DIR / filename
         with open(filepath, "r", encoding="utf-8") as f:
             content = f.read()
             lines_filtered = [l for l in content.splitlines() if not l.strip().startswith("#require")]
@@ -196,6 +171,8 @@ def generate_scenario(round_number: int, active_client_indices: list) -> str:
     lines.append("")
     lines.append("// Scenario")
     lines.append("")
+    if round_number != 1:
+        lines.append(f"+training-round({round_number}).")
     
     if round_number >= WITHDRAW_CONSENT_ROUND and WITHDRAW_CONSENT_ROUND != -1:
         lines.append("")
@@ -252,58 +229,12 @@ def run_eflint(scenario_content: str, label: str) -> tuple[bool, str, float, flo
     Writes scenario_content to a temporary file, calls the eFLINT REPL,
     and returns (compliant: bool, raw_output: str)
     """
-    scenario_path = os.path.join(EFLINT_DIR, f"_tmp_{label}.eflint")
-
-    #File Write Time
-    t_io_start = time.perf_counter()
-    with open(scenario_path, "w", newline="\n", encoding="utf-8") as f:
-        f.write(scenario_content)
-    
-    io_write_time = time.perf_counter() - t_io_start
-
-    # In case subprocess fails
-    compliant = False
-    output = ""
-    reasoning_time = 0.0
-    io_del_time = 0.0
-
-    try:
-        env = os.environ.copy()
-        env["PATH"] = r"C:\ghcup\bin;C:\Users\Eric\ghcup\bin;C:\msys64\usr\bin;" + env["PATH"]
-        cabal_exe = r"C:\ghcup\bin\cabal-3.14.2.0.exe"
-        scenario_filename = os.path.basename(scenario_path)
-        cmd = f'"{cabal_exe}" exec eflint-repl -- "{scenario_filename}"'
-
-        #Subprocess Time
-        t_sub_start = time.perf_counter()
-
-        result = subprocess.run(
-            cmd,
-            capture_output = True,
-            text = True,
-            cwd = EFLINT_DIR,
-            env=env,
-            timeout = 120,
-            shell=True,
-            stdin=subprocess.DEVNULL,
-        )
-        sub_time = time.perf_counter() - t_sub_start
-
-        output = result.stdout + result.stderr
-        compliant = parse_compliance_result(output)
-
-        # Calculate reasoning and overhead time
-        reasoning_time = max(0.0, sub_time - CABAL_BOOT_OVERHEAD)
-    
-    finally:
-        if os.path.exists(scenario_path):
-            t_del_start = time.perf_counter()
-            os.remove(scenario_path)
-            io_del_time = time.perf_counter() - t_del_start
-
-    overhead_time = io_write_time + io_del_time + CABAL_BOOT_OVERHEAD
-
-    return compliant, output, reasoning_time, overhead_time
+    t_start = time.perf_counter()
+    output, sub_time = run_repl(scenario_content, args)
+    total_time = time.perf_counter() - t_start
+    reasoning_time = max(0.0, sub_time - CABAL_BOOT_OVERHEAD)
+    overhead_time = total_time - sub_time + CABAL_BOOT_OVERHEAD
+    return parse_compliance_result(output), output, reasoning_time, overhead_time
 
 def parse_compliance_result(output: str) -> bool:
     """
@@ -328,7 +259,11 @@ def check_eflint_compliance(round_number: int, active_client_indices: list) -> t
     Runs the full eFLINT compliance check for the given round.
     """
     scenario = generate_scenario(round_number, active_client_indices)
-    return run_eflint(scenario, label=f"compliance_round_{round_number}")
+    compliant, output, reasoning_time, overhead_time = run_eflint(scenario, label=f"compliance_round_{round_number}")
+    query_count = sum("query successful" in line or "query failed" in line for line in output.splitlines())
+    if query_count != 2 * len(active_client_indices):
+        raise RuntimeError(f"Unexpected eFLINT query output:\n{output}")
+    return compliant and "disabled action:" not in output, output, reasoning_time, overhead_time
 
 def run_eflint_diagnostics(round_number: int, active_client_indices: list) -> None:
     """
@@ -338,7 +273,7 @@ def run_eflint_diagnostics(round_number: int, active_client_indices: list) -> No
     spec_files = ["Ontology.eflint", "Consent.eflint", "Participation_lite.eflint", "Init_lite.eflint"]
     spec_content = []
     for filename in spec_files:
-        filepath = os.path.join(EFLINT_DIR, filename)
+        filepath = SPEC_DIR / filename
         with open(filepath, "r", encoding="utf-8") as f:
             content = f.read()
             lines_filtered = [l for l in content.splitlines() if not l.strip().startswith("#require")]
@@ -404,7 +339,7 @@ def run_eflint_diagnostics(round_number: int, active_client_indices: list) -> No
     print("-" * 50)
     for i, check in enumerate(checks):
         if i < len(query_outputs):
-            status = "✓ HOLDS" if query_outputs[i] else "✗ DOES NOT HOLD"
+            status = "HOLDS" if query_outputs[i] else "DOES NOT HOLD"
             print(f"  {status}: {check}")
     print("-" * 50)
 
@@ -423,7 +358,7 @@ class VFLClient():
         
         data_enc = data.copy()
 
-        for col in data_enc.select_dtypes(include=['str',  'category']).columns:
+        for col in data_enc.select_dtypes(include=['object', 'string', 'category']).columns:
             data_enc[col] = data_enc[col]. astype('category').cat.codes
 
         scaler = StandardScaler()
@@ -717,7 +652,7 @@ for round_idx in range(TOTAL_ROUNDS):
         "train_round": round_number,
         "accuracy": data[-1]['accuracy'],
         "clients": NOF_CLIENTS,
-        "compliant": True,
+        "compliant": True if EFLINT_ENABLED else None,
         "reasoning_time_s": round(round_reasoning_time, 4),
         "infrastructure_time_s": round(round_infra_time, 4),
         "vfl_time_s": round(round_vfl_time, 4)
@@ -731,11 +666,12 @@ print(f"Total pure VFL training: {total_vfl_time:.2f}s")
 print(f"Total eFLINT Reasoning: {total_reasoning_time:.2f}s")
 print(f"Total Infrastructure (I/O): {total_infrastructure_time:.2f}s")
 
-os.makedirs("./run_dumps", exist_ok=True)
+args.output_dir.mkdir(parents=True, exist_ok=True)
 
 payload = {
     "metadata": {
         "total_rounds": TOTAL_ROUNDS,
+        "eflint_enabled": EFLINT_ENABLED,
         "REMOVE_CLIENT_ROUND": REMOVE_CLIENT_ROUND,
         "SHRINK_SERVER": SHRINK_SERVER,
         "ADD_CLIENT_ROUND": ADD_CLIENT_ROUND,
@@ -750,7 +686,7 @@ payload = {
     "results": train_results
 }
 
-filename = f"./run_dumps/vfl_test_results_{pd.Timestamp.now().strftime('%Y%m%d_%H%M%S')}.json"
+filename = args.output_dir / f"vfl_test_results_{pd.Timestamp.now().strftime('%Y%m%d_%H%M%S_%f')}.json"
 print(f"Saving to file {filename}")
 with open(filename, "w") as f:
     json.dump(payload, f, indent=2)
