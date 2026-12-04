@@ -22,6 +22,7 @@ __pycache__
 definitions.json
 definitions.bak
 *.DS_Store
+!/backup/**/.DS_Store
 # Output of the go coverage tool, specifically when used with LiteIDE
 *.out
 *.vscode
@@ -42,5 +43,5 @@ datasets/*.csv
 .env
 fabric/fabric_config/ssh_config
 /.idea
-/run_dumps
 server_state.pth
+/run_dumps/vfl_test_results_*.json

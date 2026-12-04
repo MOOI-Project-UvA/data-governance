@@ -1,0 +1,38 @@
+// Init_lite
+
+#require "Participation.eflint".
+
+// Domain Instances
+
++controller("company-a").
++controller("company-b").
++controller("company-c").
+
++primary-controller("company-a").
+
++data-subject("data-subject").
+
++data("energy-consumption-data").
++data("housing-characteristics-data").
++data("climate-data").
+
++purpose("building-energy-consumption-prediction").
++training-round(1).
+
+// Initial State
+
+// Consent - GDPR Art. 6(1)(a) + Art. 7
++consent("data-subject", "company-a", "building-energy-consumption-prediction", "energy-consumption-data").
++consent("data-subject", "company-b", "building-energy-consumption-prediction", "housing-characteristics-data").
++consent("data-subject", "company-c", "building-energy-consumption-prediction", "climate-data").
+
+// Lawfulness - GDPR Art. 5(1)(a)
++personal-data-processed-lawfully("company-a").
++personal-data-processed-lawfully("company-b").
++personal-data-processed-lawfully("company-c").
+
+// Purpose limitation - GDPR Art. 5(1)(b)
++purpose-limitation("company-a", "building-energy-consumption-prediction").
++purpose-limitation("company-b", "building-energy-consumption-prediction").
++purpose-limitation("company-c", "building-energy-consumption-prediction").
+

@@ -1,0 +1,51 @@
+// Participation
+
+#require "Consent.eflint".
+
+// Facts
+
+// GDPR Art. 5(1)(a) - Lawfulness, fairness, transperency
+Fact personal-data-processed-lawfully Identified by controller.
+
+// GDPR Art. 5(1)(b) - Purpose Limitation
+Fact purpose-limitation Identified by controller * purpose.
+
+// GDPR Art. 5(1)(c) - Data minimisation
+Fact privacy-technique-applied Identified by controller * training-round * purpose * data.
+
+// Intermediate state facts
+Fact personal-data-collection Identified by controller * training-round * data-subject * purpose * data.
+
+// Duties
+
+// Duty - Apply privacy techniques (GDPR Art. 5(1)(c))
+Duty apply-privacy-techniques
+    Holder controller
+    Claimant data-subject
+    Related to training-round, purpose, data
+    Violated when personal-data-collection(controller, training-round, data-subject, purpose,data)
+        && !privacy-technique-applied(controller, training-round, purpose, data).
+
+// Acts
+
+// Step 1 - Collect personal data (GDPR Art. 5 + Art. 6)
+Act collect-personal-data
+    Actor controller
+    Recipient data-subject
+    Related to purpose, training-round, data
+    Holds when consent(data-subject, controller, purpose, data)
+        && personal-data-processed-lawfully(controller)
+        && purpose-limitation(controller, purpose)
+    Creates personal-data-collection(controller, training-round, data-subject, purpose, data)
+    Creates apply-privacy-techniques(controller, data-subject, training-round, purpose, data).
+
+// Step 2 - Fulfil privacy techniques duty (GDPR Art. 5(1)(c))
+Act fulfil-privacy-techniques
+    Actor controller
+    Recipient data-subject
+    Related to training-round, purpose, data
+    Holds when apply-privacy-techniques(controller, data-subject, training-round, purpose, data)
+        && personal-data-collection(controller, training-round, data-subject, purpose, data)
+    Creates privacy-technique-applied(controller, training-round, purpose, data)
+    Terminates apply-privacy-techniques(controller, data-subject, training-round, purpose, data).
+    
